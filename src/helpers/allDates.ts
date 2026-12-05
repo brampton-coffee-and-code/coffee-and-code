@@ -1,5 +1,6 @@
 const firstEvent = '2026-01-10';
 const weeksToSkip: string[] = [
+  '2026-12-26',
 ];
 
 const extraWeeks: string[] = [
